@@ -1,0 +1,36 @@
+```
+Entity.getAll();
+Entity.getAnimalAge(entity);
+Entity.getEntityTypeId(entity);
+Entity.getHealth(entity);
+Entity.getMobSkin(entity);
+Entity.getNameTag(entity);
+Entity.getPitch(entity);
+Entity.getRenderType(entity);
+Entity.getRider(entity);
+Entity.getRiding(entity);
+Entity.getVelX(entity);
+Entity.getVelY(entity);
+Entity.getVelZ(entity);
+Entity.getX(entity);
+Entity.getY(entity);
+Entity.getYaw(entity);
+Entity.getZ(entity);
+Entity.remove(entity);
+Entity.rideAnimal(rider, mount);
+Entity.setAnimalAge(entity, age);
+Entity.setCarriedItem(entity, id, count, damage);
+Entity.setFireTicks(entity, howLong);
+Entity.setHealth(entity, health);
+Entity.setMobSkin(entity, skin);
+Entity.setNameTag(entity, name);
+Entity.setPosition(entity, x, y, z);
+Entity.setPositionRelative(entity, x, y, z);
+Entity.setRenderType(entity, renderType);
+Entity.setRot(entity, yaw, pitch);
+Entity.setSneaking(entity, isSneaking);
+Entity.setVelX(entity, amount);
+Entity.setVelY(entity, amount);
+Entity.setVelZ(entity, amount);
+Entity.spawnMob(x, y, z, typeId, skin);
+```
