@@ -1,0 +1,30 @@
+```
+addItemInventory(id, amount, damage);
+bl_setMobSkin(entity, skin);
+bl_spawnMob(x, y, z, typeId, skin);
+clientMessage(text);
+explode(x, y, z, radius);
+getCarriedItem();
+getLevel();
+getPitch(par1Object);
+getPlayerEnt();
+getPlayerX();
+getPlayerY();
+getPlayerZ();
+getTile(par1int, par2int, par3int);
+getYaw(entity);
+preventDefault();
+print(text);
+rideAnimal(rider, mount);
+setNightMode(isNight);
+setPosition(entity, x, y, z);
+setPositionRelative(entity, x, y, z);
+setRot(entity, yaw, pitch);
+setTile(x, y, z, id, damage);
+setVelX(entity, amount);
+setVelY(entity, amount);
+setVelZ(entity, amount);
+spawnChicken(x, y, z, skin);
+spawnCow(x, y, z, skin);
+spawnPigZombie(x, y, z, itemId, skin);
+```
