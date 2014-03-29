@@ -1,3 +1,4 @@
+```
 useItem(x, y, z, itemId, blockId, side, itemDamage, blockDamage);
 destroyBlock(x, y, z, side);
 startDestroyBlock(x, y, z, side);
@@ -14,3 +15,4 @@ levelEventHook(player, eventType, x, y, z, data);
 blockEventHook(x, y, z, type, data);
 serverMessageReceiveHook(str);
 chatReceiveHook(str, sender);
+```
