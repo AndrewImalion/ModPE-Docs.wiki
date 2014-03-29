@@ -147,16 +147,16 @@ function setPosition(ent, x, y, z);
 
 ###setPositionRelative
 ```
-function setPositionRelative(ent,x,y,z);
+function setPositionRelative(ent, x, y, z);
 ```
 * This sets the location of the specified entity relative to the current coordinates.
 * The parameter `ent` accepts a native entity
 * The parameters `x, y, z` accept a number
-* If attackHook is not used, getPlayerEnt() should be used as the ent parameter
+* If attackHook is not used, getPlayerEnt() should be used as the `ent` parameter
 
 ###setRot
 ```
-function setRot(ent,yaw,pitch);
+function setRot(ent, yaw, pitch);
 ```
 * This sets the rotation of the specified entity's head to the specified yaw and pitch
 * The parameter `ent` accepts a native entity
@@ -168,7 +168,7 @@ function setRot(ent,yaw,pitch);
 function setTile(x, y, z, blockId, damageValue);
 ```
 * This sets the specified Block ID at the specified X, Y, and Z coordinates
-* The parameters `x, y, z, blockId, damageValue` accept a number
+* The parameters `x` `y` `z` `blockId` `damageValue` accept a number
 
 ###setVelX
 ```
@@ -181,7 +181,7 @@ function setVelX(ent, velocity);
 
 ###setVelY
 ```
-function setVelY(ent,velocity);
+function setVelY(ent, velocity);
 ```
 * This sets the Y velocity of the specified entity
 * The parameter `ent` accepts a native entity
@@ -190,7 +190,7 @@ function setVelY(ent,velocity);
 
 ###setVelZ
 ```
-function setVelZ(ent,velocity);
+function setVelZ(ent, velocity);
 ```
 * This sets the Z velocity of the specified entity
 * The parameter `ent` accepts a native entity
