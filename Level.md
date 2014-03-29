@@ -1,0 +1,33 @@
+```
+Level.destroyBlock(x, y, z, shouldDrop);
+Level.dropItem(x, y, z, range, id, count, damage);
+Level.explode(x, y, z, radius);
+Level.getAddress();
+Level.getBrightness(x, y, z);
+Level.getChestSlot(x, y, z, slot);
+Level.getChestSlotCount(x, y, z, slot);
+Level.getChestSlotData(x, y, z, slot);
+Level.getData(x, y, z);
+Level.getFurnaceSlot(x, y, z, slot);
+Level.getFurnaceSlotCount(x, y, z, slot);
+Level.getFurnaceSlotData(x, y, z, slot);
+Level.getGameMode();
+Level.getSignText(x, y, z, line);
+Level.getTile(x, y, z);
+Level.getTime();
+Level.getWorldDir();
+Level.getWorldName();
+Level.playSound(x, y, z, sound, volume, pitch);
+Level.playSoundEnt(entity, sound, volume, pitch);
+Level.setChestSlot(x, y, z, slot, id, damage, count);
+Level.setFurnaceSlot(x, y, z, slot, id, damage, count);
+Level.setGameMode(gamemode);
+Level.setNightMode(isNight);
+Level.setSignText(x, y, z, line, text);
+Level.setSpawn(x, y, z);
+Level.setTile(x, y, z, id, damage);
+Level.setTime(time);
+Level.spawnChicken(x, y, z, skin);
+Level.spawnCow(x, y, z, skin);
+Level.spawnMob(x, y, z, typeId, skin);
+```
