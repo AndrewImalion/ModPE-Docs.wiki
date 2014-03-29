@@ -6,6 +6,7 @@ function addItemInventory(id, amount, damageValue);
 ```
 * This adds the specified amount of the specified item/block to the player's inventory
 * The parameters `ID, amount, damageValue` accept a number
+
 ###bl_setMobSkin
 ```
 function setMobSkin(mob, "image");
