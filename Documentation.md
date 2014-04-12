@@ -160,6 +160,8 @@ Entity.spawnMob(x, y, z, typeId, skin);
 Item.addCraftRecipe(id, count, damage, ingredients);
 Item.addFurnaceRecipe(inputId, outputId, outputDamage);
 Item.getName(id, damage, raw);
+Item.setCategory(id, category, whatever);
+Item.setMaxDamage(id, maxDamage);
 
 Block.defineBlock(blockId, name, textureNames materialSourceId, opaque, renderType);
 Block.setColor(blockId, colors);
