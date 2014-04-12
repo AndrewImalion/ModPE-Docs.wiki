@@ -89,7 +89,7 @@ function getPlayerY();
 ```
 function getPlayerZ();
 ```
-* This gets the player's current x, y and z coordinate
+* This gets the player's current z coordinate
 * Accepts no parameters
 
 ###getTile
