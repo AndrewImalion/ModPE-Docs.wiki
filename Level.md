@@ -1,5 +1,7 @@
 ###### This is a detailed documentation of the Level functions
 
+***
+
 ###destroyBlock
 ```
 function Level.destroyBlock(x, y, z, shouldDrop);
