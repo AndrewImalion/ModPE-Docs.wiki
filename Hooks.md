@@ -102,6 +102,8 @@ function useItem(x, y, z, itemId, blockId, side, itemDamage, blockDamage) { }
 ```
 * No information available
 
+***
+
 ```
 attackHook(attacker, victim);
 blockEventHook(x, y, z, type, data);
