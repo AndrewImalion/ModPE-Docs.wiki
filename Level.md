@@ -1,3 +1,193 @@
+###### This is a detailed documentation of the Level functions
+
+###destroyBlock
+```
+function Level.destroyBlock(x, y, z, shouldDrop);
+```
+* No information available
+
+###dropItem
+```
+function Level.dropItem(x, y, z, range, id, count, damage);
+```
+* No information available
+
+###explode
+```
+function Level.explode(x, y, z, radius);
+```
+* No information available
+
+###getAddress
+```
+function Level.getAddress();
+```
+* No information available
+
+###getBrightness
+```
+function Level.getBrightness(x, y, z);
+```
+* No information available
+
+###getChestSlot
+```
+function Level.getChestSlot(x, y, z, slot);
+```
+* No information available
+
+###getChestSlotCount
+```
+function Level.getChestSlotCount(x, y, z, slot);
+```
+* No information available
+
+###getChestSlotData
+```
+function Level.getChestSlotData(x, y, z, slot);
+```
+* No information available
+
+###getData
+```
+function Level.getData(x, y, z);
+```
+* No information available
+
+###getFurnaceSlot
+```
+function Level.getFurnaceSlot(x, y, z, slot);
+```
+* No information available
+
+###getFurnaceSlotCount
+```
+function Level.getFurnaceSlotCount(x, y, z, slot);
+```
+* No information available
+
+###getFurnaceSlotData
+```
+function Level.getFurnaceSlotData(x, y, z, slot);
+```
+* No information available
+
+###getGameMode
+```
+function Level.getGameMode();
+```
+* No information available
+
+###getSignText
+```
+function Level.getSignText(x, y, z, line);
+```
+* No information available
+
+###getTile
+```
+function Level.getTile(x, y, z);
+```
+* No information available
+
+###getTime
+```
+function Level.getTime();
+```
+* No information available
+
+###getWorldDir
+```
+function Level.getWorldDir();
+```
+* No information available
+
+###getWorldName
+```
+function Level.getWorldName();
+```
+* No information available
+
+###playSound
+```
+function Level.playSound(x, y, z, sound, volume, pitch);
+```
+* No information available
+
+###playSoundEnt
+```
+function Level.playSoundEnt(entity, sound, volume, pitch);
+```
+* No information available
+
+###setChestSlot
+```
+function Level.setChestSlot(x, y, z, slot, id, damage, count);
+```
+* No information available
+
+###setFurnaceSlot
+```
+function Level.setFurnaceSlot(x, y, z, slot, id, damage, count);
+```
+* No information available
+
+###setGameMode
+```
+function Level.function(gamemode);
+```
+* No information available
+
+###setNightMode
+```
+function Level.setNightMode(isNight);
+```
+* No information available
+
+###setSignText
+```
+function Level.setSignText(x, y, z, line, text);
+```
+* No information available
+
+###setSpawn
+```
+function Level.setSpawn(x, y, z);
+```
+* No information available
+
+###setTile
+```
+function Level.setTile(x, y, z, id, damage);
+```
+* No information available
+
+###setTime
+```
+function Level.setTime(time);
+```
+* No information available
+
+###spawnChicken
+```
+function Level.spawnChicken(x, y, z, skin);
+```
+* No information available
+
+###spawnCow
+```
+function Level.spawnCow(x, y, z, skin);
+```
+* No information available
+
+###spawnMob
+```
+function Level.spawnMob(x, y, z, typeId, skin);
+```
+* No information available
+
+***
+
 ```
 Level.destroyBlock(x, y, z, shouldDrop);
 Level.dropItem(x, y, z, range, id, count, damage);
