@@ -1,5 +1,7 @@
 ###### This is a detailed documentation of the ModPE functions
 
+***
+
 ###joinServer
 ```
 function ModPE.joinServer(serverAddress, port);
