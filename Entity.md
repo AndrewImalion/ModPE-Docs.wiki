@@ -1,3 +1,207 @@
+###### This is a detailed documentation of the Entity functions
+
+***
+
+###getAll
+```
+function Entity.getAll();
+```
+* No information available
+
+###getAnimalAge
+```
+function Entity.getAnimalAge(entity);
+```
+* No information available
+
+###getEntityTypeId
+```
+function Entity.getEntityTypeId(entity);
+```
+* No information available
+
+###getHealth
+```
+function Entity.getHealth(entity);
+```
+* No information available
+
+###getMobSkin
+```
+function Entity.getMobSkin(entity);
+```
+* No information available
+
+###getNameTag
+```
+function Entity.getNameTag(entity);
+```
+* No information available
+
+###getPitch
+```
+function Entity.getPitch(entity);
+```
+* No information available
+
+###getRenderType
+```
+function Entity.getRenderType(entity);
+```
+* No information available
+
+###getRider
+```
+function Entity.getRider(entity);
+```
+* No information available
+
+###getVelX
+```
+function Entity.getVelX(entity);
+```
+* No information available
+
+###getVelY
+```
+function Entity.getVelY(entity);
+```
+* No information available
+
+###getVelZ
+```
+function Entity.getVelZ(entity);
+```
+* No information available
+
+###getX
+```
+function Entity.getX(entity);
+```
+* No information available
+
+###getY
+```
+function Entity.getY(entity);
+```
+* No information available
+
+###getYaw
+```
+function Entity.getYaw(entity);
+```
+* No information available
+
+###getZ
+```
+function Entity.getZ(entity);
+```
+* No information available
+
+###remove
+```
+function Entity.remove(entity);
+```
+* No information available
+
+###rideAnimal
+```
+function Entity.rideAnimal(rider, mount);
+```
+* No information available
+
+###setAnimalAge
+```
+function Entity.setAnimalAge(entity, age);
+```
+* No information available
+
+###setCarriedItem
+```
+function Entity.setCarriedItem(entity, id, count, damage);
+```
+* No information available
+
+###setFireTicks
+```
+function Entity.setFireTicks(entity, howLong);
+```
+* No information available
+
+###setHealth
+```
+function Entity.setHealth(entity, health);
+```
+* No information available
+
+###setMobSkin
+```
+function Entity.setMobSkin(entity, skin);
+```
+* No information available
+
+###setNameTag
+```
+function Entity.setNameTag(entity, name);
+```
+* No information available
+
+###setPosition
+```
+function Entity.setPosition(entity, x, y, z);
+```
+* No information available
+
+###setPositionRelative
+```
+function Entity.setPositionRelative(entity, x, y, z);
+```
+* No information available
+
+###setRenderType
+```
+function Entity.setRenderType(entity, renderType);
+```
+* No information available
+
+###setRot
+```
+function Entity.setRot(entity, yaw, pitch);
+```
+* No information available
+
+###setSneaking
+```
+function Entity.setSneaking(entity, isSneaking);
+```
+* No information available
+
+###setVelX
+```
+function Entity.setVelX(entity, amount);
+```
+* No information available
+
+###setVelY
+```
+function Entity.setVelY(entity, amount);
+```
+* No information available
+
+###setVelZ
+```
+function Entity.setVelZ(entity, amount);
+```
+* No information available
+
+###spawnMob
+```
+function Entity.spawnMob(x, y, z, typeId, skin);
+```
+* No information available
+
+***
+
 ```
 Entity.getAll();
 Entity.getAnimalAge(entity);
