@@ -41,13 +41,15 @@ function destroyBlock(x, y, z, side) { }
 ```
 function entityAddedHook(entity) { }
 ```
-* No information available
+* Called when an entity is added to the game.
+* `entity`: The entity.
 
 ###entityRemovedHook
 ```
 function entityRemovedHook(entity) { }
 ```
-* No information available
+* Called when an entity is removed from the world.
+* `entity`: The entity.
 
 ###leaveGame
 ```
@@ -65,7 +67,7 @@ function levelEventHook(player, eventType, x, y, z, data) { }
 ```
 function modTick() { }
 ```
-* Called every game tick. 1/20 of a second. (Called 20 times in a second.)
+* Called every game tick. A game tick is 1/20 of a second. (Called 20 times in a second.)
 
 ###newLevel
 ```
@@ -74,6 +76,7 @@ function newLevel(hasLevel) { }
 * Called when the user starts loading a level.
 * `hasLevel`: ?
 
+###procCmd
 ```
 function procCmd(cmd) { }
 ```
