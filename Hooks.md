@@ -4,7 +4,9 @@
 ```
 function attackHook(attacker, victim) { }
 ```
-* No information available
+* Called when an entity is attacked.
+* `attacker`: The entity who attacked.
+* `victim`: The entity who got attacked.
 
 ###blockEventHook
 ```
@@ -22,13 +24,18 @@ function chatReceiveHook(str, sender) { }
 ```
 function deathHook(attacker, victim) { }
 ```
-* No information available
+* Called when an entity dies.
+* `attacker`: The entity who killed.
+* `victim`: The entity who died.
 
 ###destroyBlock
 ```
 function destroyBlock(x, y, z, side) { }
 ```
-* No information available
+* Called when a block is destroyed.
+* `x, y, z`: The coordinates of the destroyed block.
+* `side`: The side in which the block is destroyed.
+* __Note:__ When this function is called, the block is ABOUT to be destroyed. After this function is called, the block will be destroyed.
 
 ###entityAddedHook
 ```
@@ -46,7 +53,7 @@ function entityRemovedHook(entity) { }
 ```
 function leaveGame() { }
 ```
-* No information available
+* Called when the user exits a world.
 
 ###levelEventHook
 ```
@@ -58,25 +65,20 @@ function levelEventHook(player, eventType, x, y, z, data) { }
 ```
 function modTick() { }
 ```
-* No information available
+* Called every game tick. 1/20 of a second. (Called 20 times in a second.)
 
 ###newLevel
 ```
 function newLevel(hasLevel) { }
 ```
-* No information available
+* Called when the user starts loading a level.
+* `hasLevel`: ?
 
-###newLevel
-```
-function newLevel(hasLevel) { }
-```
-* No information available
-
-###procCmd
 ```
 function procCmd(cmd) { }
 ```
-* No information available
+* Called when a command is entered. (Chat text with "/" prefix.)
+* `cmd`: The command, with arguments and "/" omitted.
 
 ###selectLevelHook
 ```
@@ -100,7 +102,13 @@ function startDestroyBlock(x, y, z, side) { }
 ```
 function useItem(x, y, z, itemId, blockId, side, itemDamage, blockDamage) { }
 ```
-* No information available
+* Called when a block is tapped.
+* `x, y, z`: The coordinates of the block tapped.
+* `itemId`: The ID of the item held by the player.
+* `blockId`: The ID of the block tapped.
+* `side`: Side of the block tapped.
+* `itemDamage`: Damage value of the item held.
+* `blockDamage`: Damage value of the block tapped.
 
 ***
 
