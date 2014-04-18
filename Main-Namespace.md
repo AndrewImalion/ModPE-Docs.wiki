@@ -4,49 +4,53 @@
 ```
 function addItemInventory(id, amount, damage);
 ```
-* This adds the specified amount of the specified item/block to the player's inventory
-* The parameters `id` `amount` `damage` accept a number
+* This adds the any amount of any item/block to the player's inventory
+* (Integer) `id`: The data value of the desired item/block
+* (Integer) `amount`: The amount of the item/block you want to add
+* (Integer) `damage`: The damage value of the item/block
 
 ###bl_setMobSkin
 ```
-function setMobSkin(entity, "image");
+function setMobSkin(entity, image);
 ```
-* This sets the image of the specified entity
+* This sets the image of the any entity
 * An image found in the assets folder of the Minecraft Pocket Edition archive can be used as the parameter `image`
-* If getPlayerEnt is not used, attackHook must be used
-* The parameter `entity` accepts a native entity
-* The parameter `image` accepts a string
+* (Native entity) `entity`: The desired entity that will have its skin changed
+* (String) `image`: The image that the entity will use as its skin
 
 ###bl_spawnMob
 ```
-function bl_spawnMob(x, y, z, typeId, "image");
+function bl_spawnMob(x, y, z, typeId, image);
 ```
 * Deprecated (shows toast/clientMessage "Nag: update to Level.spawnMob"), use Level.spawnMob instead
-* This can spawn any entity found in Minecraft Pocket Edition, specified by the mobId, at the specified x, y, and z coordinates
+* This can spawn any entity found in Minecraft Pocket Edition, specified by the entity ID, at the specified x, y, and z coordinates
 * An image found in the assets folder of the Minecraft Pocket Edition archive can be used as the parameter `image`
-* The parameters `x` `y` `z` `typeId` accept a number
-* The parameter `image` accepts a string
+* (Number) `x, y, z`: The desired coordinates of where the entity will be placed
+* (Integer) `typeId`: The entity ID of the entity you want to spawn
+* (String) `image`: The image that the entity will use as its skin
 
 ###clientMessage
 ```
-function clientMessage("text");
+function clientMessage(text);
 ```
 * This displays the specified text in the chat
-* The parameter `text` accepts a string
+* (String) `text`: The text that should be displayed
 
 ###explode
 ```
 function explode(x, y, z, radius);
 ```
 * This causes an explosion, where the centre is at the specified x, y and z coordinates
-* The size of the explosion is based upon the specified raduis
+* The size of the explosion is based upon the specified radius
 * The parameters `x` `y` `z` `radius` accept a number
+* (Number) `x, y, z`: The coordinates of the centre of the explosion
+* (Number) `radius`: The radius of the explosion
 
 ###getCarriedItem
 ```
 function getCarriedItem();
 ```
-* This gets the Data Value of the item or block the player is currently holding
+* This returns the data value of the item/block the player is currently holding
 * Accepts no parameters
 
 ###getLevel
@@ -59,54 +63,54 @@ function getLevel();
 ```
 function getPitch(entity);
 ```
-* This gets the entity's current pitch (up/down head rotation)
+* This returns the entity's current pitch (up/down head rotation)
 * Highest and lowest values are 90 and -90 respectively
-* The parameter `entity` accepts a native entity
-* If no parameter is specified, this will default to the player
+* If no parameter is specified, it will default to the player
+* (Entity) `entity`: The target entity that holds the pitch value
 
 ###getPlayerEnt
 ```
 function getPlayerEnt();
 ```
-* This gets the player's native entity ID
+* This returns the player's native entity ID
 * Accepts no parameters
 
 ###getPlayerX
 ```
 function getPlayerX();
 ```
-* This gets the player's current x coordinate
+* This returns the player's current x coordinate
 * Accepts no parameters
 
 ###getPlayerY
 ```
 function getPlayerY();
 ```
-* This gets the player's current y coordinate
+* This returns the player's current y coordinate
 * Accepts no parameters
 
 ###getPlayerZ
 ```
 function getPlayerZ();
 ```
-* This gets the player's current z coordinate
+* This returns the player's current z coordinate
 * Accepts no parameters
 
 ###getTile
 ```
 function getTile(x, y, z);
 ```
-* This gets the data value of the block at the specified coordinates
-* The parameters `x` `y` `z` accept a number
+* This returns the data value of the block at the specified coordinates
+* (Number) `x, y, z`: The desired coordinates to get the block ID
 
 ###getYaw
 ```
 function getYaw(entity);
 ```
-* This gets the entity's current yaw (left/right head rotation)
+* This returns the entity's current yaw (left/right head rotation)
 * Has an infinite highest and lowest value
-* The parameter `entity` accepts a native entity
 * If no parameter is specified, this will default to the player
+* (entity) `entity`: The target entity that holds the yaw value
 
 ###preventDefault
 ```
@@ -117,18 +121,18 @@ function preventDefault();
 
 ###print
 ```
-function print("text");
+function print(text);
 ```
 * This displays the specified text as a pop-up toast message
-* The parameter `text` accepts a string
+* (String) `text`: The text to show on the pop-up toast
 
 ###rideAnimal
 ```
 function rideAnimal(rider, target);
 ```
 * This makes the `rider` ride the target
-* attackHook must be used for this function to work
-* The parameters `rider` `target` accept a native entity
+* (Entity) `rider`: The entity that will ride the target
+* (Entity) `target`: The entity that will be ridden by the rider
 
 ###setNightMode
 ```
@@ -141,94 +145,95 @@ function setNightMode(isNight);
 function setPosition(entity, x, y, z);
 ```
 * This sets the location of the specified entity to the specified coordinates
-* The parameter `entity` accepts a native entity
-* The parameters `x` `y` `z` accept a number
 * If attackHook is not used, getPlayerEnt() can be used as the entity parameter
+* (Entity) `entity`: The target entity that will be teleported
+* (Number) `x, y, z`: The desired coordinates of which the entity will be teleported to
 
 ###setPositionRelative
 ```
 function setPositionRelative(entity, x, y, z);
 ```
 * This sets the location of the specified entity relative to the current coordinates
-* The parameter `entity` accepts a native entity
-* The parameters `x` `y` `z` accept a number
 * If attackHook is not used, getPlayerEnt() should be used as the `entity` parameter
+* (Entity) `entity`: The target entity that will be teleported
+* (Number) `x, y, z`: The desired relative coordinates of which the entity will be teleported to
 
 ###setRot
 ```
 function setRot(entity, yaw, pitch);
 ```
 * This sets the rotation of the specified entity's head to the specified yaw and pitch
-* The parameter `entity` accepts a native entity
-* The parameters `yaw` `pitch` accept a number
 * If attackHook is not used, getPlayerEnt() should be used as the entity parameter
+* (Entity) `entity`: The target entity that will have its head rotation modified
+* (Number) `yaw, pitch`: The desired yaw and pitch of the entity
 
 ###setTile
 ```
 function setTile(x, y, z, blockId, damage);
 ```
 * This sets the specified Block ID at the specified x, y, and z coordinates
-* The parameters `x` `y` `z` `blockId` `damage` accept a number
+* (Number) `x, y, z`: The desired coordinates to change the block
+* (Integer) `blockId`: The desired ID of the block it will be changed to
+* (Integer) `damage`: The desired damage value of the new block
 
 ###setVelX
 ```
 function setVelX(entity, velocity);
 ```
 * This sets the x velocity of the specified entity
-* The parameter `entity` accepts a native entity
-* The parameter `velocity` accepts a number
-* If attackHook is not used, getPlayerEnt() should be used as the `entity` parameter
+* (Entity) `entity`: The desired entity to have its velocity modified
+* (Number) `velocity`: The desired strength of the entity's velocity
 
 ###setVelY
 ```
 function setVelY(entity, velocity);
 ```
 * This sets the y velocity of the specified entity
-* The parameter `entity` accepts a native entity
-* The parameter `velocity` accepts a number
-* If attackHook is not used, getPlayerEnt() should be used as the `entity` parameter
+* (Entity) `entity`: The desired entity to have its velocity modified
+* (Number) `velocity`: The desired strength of the entity's velocity
 
 ###setVelZ
 ```
 function setVelZ(entity, velocity);
 ```
 * This sets the z velocity of the specified entity
-* The parameter `entity` accepts a native entity
-* The parameter `velocity` accepts a number
-* If attackHook is not used, getPlayerEnt() should be used as the `entity` parameter
+* (Entity) `entity`: The desired entity to have its velocity modified
+* (Number) `velocity`: The desired strength of the entity's velocity
 
 ###spawnCow
 ```
-function spawnCow(x, y, z, "image");
+function spawnCow(x, y, z, image);
 ```
 * This spawns a cow at the specified x, y, and z coordinates
-* An image found in the assets folder of the Minecraft Pocket Edition archive can be used as the parameter "image"
-* The parameters `x` `y` `z` accept a number
-* The parameter `image` accepts a string
+* An image found in the assets folder of the Minecraft Pocket Edition archive can be used as the parameter image
 * Returns the entity spawned
+* (Number) `x, y, z`: The desired coordinates of where the cow will be spawned
+* (String) `image`: The skin that the cow will use
 
 ###spawnChicken
 ```
-function spawnChicken(x, y, z, "image");
+function spawnChicken(x, y, z, image);
 ```
 * This spawns a cow at the specified x, y, and z coordinates
-* An image found in the assets folder of the Minecraft Pocket Edition archive can be used as the parameter "image"
-* The parameters `x` `y` `z` accept a number
-* The parameter `image` accepts a string
+* An image found in the assets folder of the Minecraft Pocket Edition archive can be used as the parameter image
 * Returns the entity spawned
+* (Number) `x, y, z`: The desired coordinates of where the chicken will be spawned
+* (String) `image`: The skin that the chicken will use
 
 ###spawnPigZombie
 ```
-function spawnPigZombie(x, y, z, heldItemId, "image");
+function spawnPigZombie(x, y, z, heldItemId, image);
 ```
 * This spawns a zombie pigman at the specified x, y, and z coordinates
 * Accepts a data value for the heldItemId parameter
-* An image found in the assets folder of the Minecraft Pocket Edition archive can be used as the parameter "image"
-* The parameters `x` `y` `z` `heldItemId` accept a number
-* The parameter `image` accepts a string
+* An image found in the assets folder of the Minecraft Pocket Edition archive can be used as the parameter image
 * Returns the entity spawned
+* (Number) `x, y, z`: The desired coordinates of where the pigman will be spawned
+* (Integer) `heldItemId`: The ID of the desired item/block the pigman will hold
+* (String) `image`: The skin that the pigman will use
 
 ***
+
 ```
 addItemInventory(id, amount, damage);
 bl_setMobSkin(entity, skin);
