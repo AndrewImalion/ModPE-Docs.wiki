@@ -15,7 +15,7 @@ function setMobSkin(entity, image);
 ```
 * This sets the image of the any entity
 * An image found in the assets folder of the Minecraft Pocket Edition archive can be used as the parameter `image`
-* (Native entity) `entity`: The desired entity that will have its skin changed
+* (Entity) `entity`: The desired entity that will have its skin changed
 * (String) `image`: The image that the entity will use as its skin
 
 ###bl_spawnMob
@@ -110,7 +110,7 @@ function getYaw(entity);
 * This returns the entity's current yaw (left/right head rotation)
 * Has an infinite highest and lowest value
 * If no parameter is specified, this will default to the player
-* (entity) `entity`: The target entity that holds the yaw value
+* (Entity) `entity`: The target entity that holds the yaw value
 
 ###preventDefault
 ```
