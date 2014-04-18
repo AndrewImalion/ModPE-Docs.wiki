@@ -18,3 +18,8 @@ Here are some basic pieces of information that will be helpful in this documenta
 * An integer is a whole number (Not a fraction, or decimal).
 * Therefore, numbers like 1, 40, -78, 0, and 48274 are all integers.
 * Numbers like 4.5 and -6.25 are not integers, as they cannot have a decimal place, or be fraction.
+
+#####Floating Point
+* As the name implies, these are numbers with a floating decimal point.
+* For example, 4.7, 0.0001, and -8765.0 are all floating point numbers
+* Numbers without a decimal place are integers
