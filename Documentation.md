@@ -13,3 +13,8 @@ Here are some basic pieces of information that will be helpful in this documenta
 * It is made up of a set of characters that can also contain spaces and numbers.
 * For example, the word "Cheeseburger", and the phrase "I ate 6 cheeseburgers" are both strings. Even "54321" could be considered as a string, if specified correctly.
 * Typically, programmers must enclose strings in quotation marks, so the data is recognised as a string rather than a number or a variable.
+
+#####Integers
+* An integer is a whole number (Not a fraction, or decimal).
+* Therefore, numbers like 1, 40, -78, 0, and 48274 are all integers.
+* Numbers like 4.5 and -6.25 are not integers, as they cannot have a decimal place, or be fraction.
