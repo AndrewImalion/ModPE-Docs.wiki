@@ -5,8 +5,8 @@
 function attackHook(attacker, victim) { }
 ```
 * Called when an entity is attacked.
-* `attacker`: The entity who attacked.
-* `victim`: The entity who got attacked.
+* (Entity) `attacker`: The entity who attacked.
+* (Entity) `victim`: The entity who got attacked.
 
 ###blockEventHook
 ```
@@ -25,16 +25,16 @@ function chatReceiveHook(str, sender) { }
 function deathHook(attacker, victim) { }
 ```
 * Called when an entity dies.
-* `attacker`: The entity who killed.
-* `victim`: The entity who died.
+* (Entity) `attacker`: The entity who killed.
+* (Entity) `victim`: The entity who died.
 
 ###destroyBlock
 ```
 function destroyBlock(x, y, z, side) { }
 ```
 * Called when a block is destroyed.
-* `x, y, z`: The coordinates of the destroyed block.
-* `side`: The side in which the block is destroyed.
+* (Integer) `x, y, z`: The coordinates of the destroyed block.
+* (Integer) `side`: The side in which the block is destroyed.
 * __Note:__ When this function is called, the block is ABOUT to be destroyed. After this function is called, the block will be destroyed.
 
 ###entityAddedHook
@@ -42,20 +42,21 @@ function destroyBlock(x, y, z, side) { }
 function entityAddedHook(entity) { }
 ```
 * Called when an entity is added to the game.
-* `entity`: The entity.
+* (Entity) `entity`: The entity.
 
 ###entityRemovedHook
 ```
 function entityRemovedHook(entity) { }
 ```
 * Called when an entity is removed from the world.
-* `entity`: The entity.
+* (Entity) `entity`: The entity.
 
 ###leaveGame
 ```
 function leaveGame() { }
 ```
 * Called when the user exits a world.
+* Accepts no parameters
 
 ###levelEventHook
 ```
@@ -68,6 +69,7 @@ function levelEventHook(player, eventType, x, y, z, data) { }
 function modTick() { }
 ```
 * Called every game tick. A game tick is 1/20 of a second. (Called 20 times in a second.)
+* Accepts no parameters
 
 ###newLevel
 ```
@@ -81,7 +83,7 @@ function newLevel(hasLevel) { }
 function procCmd(cmd) { }
 ```
 * Called when a command is entered. (Chat text with "/" prefix.)
-* `cmd`: The command, with arguments and "/" omitted.
+* (String) `cmd`: The command, with arguments and "/" omitted.
 
 ###selectLevelHook
 ```
@@ -106,12 +108,12 @@ function startDestroyBlock(x, y, z, side) { }
 function useItem(x, y, z, itemId, blockId, side, itemDamage, blockDamage) { }
 ```
 * Called when a block is tapped.
-* `x, y, z`: The coordinates of the block tapped.
-* `itemId`: The ID of the item held by the player.
-* `blockId`: The ID of the block tapped.
-* `side`: Side of the block tapped.
-* `itemDamage`: Damage value of the item held.
-* `blockDamage`: Damage value of the block tapped.
+* (Integer) `x, y, z`: The coordinates of the block tapped.
+* (Integer) `itemId`: The ID of the item held by the player.
+* (Integer) `blockId`: The ID of the block tapped.
+* (Integer) `side`: Side of the block tapped.
+* (Integer) `itemDamage`: Damage value of the item held.
+* (Integer) `blockDamage`: Damage value of the block tapped.
 
 ***
 

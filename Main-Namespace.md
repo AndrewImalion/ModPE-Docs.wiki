@@ -101,7 +101,7 @@ function getPlayerZ();
 function getTile(x, y, z);
 ```
 * This returns the data value of the block at the specified coordinates
-* (Number) `x, y, z`: The desired coordinates to get the block ID
+* (Integer) `x, y, z`: The desired coordinates to get the block ID
 
 ###getYaw
 ```
@@ -172,7 +172,7 @@ function setRot(entity, yaw, pitch);
 function setTile(x, y, z, blockId, damage);
 ```
 * This sets the specified Block ID at the specified x, y, and z coordinates
-* (Number) `x, y, z`: The desired coordinates to change the block
+* (Integer) `x, y, z`: The desired coordinates to change the block
 * (Integer) `blockId`: The desired ID of the block it will be changed to
 * (Integer) `damage`: The desired damage value of the new block
 
