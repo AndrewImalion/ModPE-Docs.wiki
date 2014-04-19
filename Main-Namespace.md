@@ -4,7 +4,7 @@
 ```
 function addItemInventory(id, amount, damage);
 ```
-* This adds the any amount of any item/block to the player's inventory
+* This adds any amount of any item/block to the player's inventory
 * (Integer) `id`: The data value of the desired item/block
 * (Integer) `amount`: The amount of the item/block you want to add
 * (Integer) `damage`: The damage value of the item/block
@@ -13,7 +13,7 @@ function addItemInventory(id, amount, damage);
 ```
 function setMobSkin(entity, image);
 ```
-* This sets the image of the any entity
+* This sets the image of any entity
 * An image found in the assets folder of the Minecraft Pocket Edition archive can be used as the parameter `image`
 * (Entity) `entity`: The desired entity that will have its skin changed
 * (String) `image`: The image that the entity will use as its skin
