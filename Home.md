@@ -13,12 +13,12 @@ Currently, ModPE is only available for Minecraft PE version 0.7.2 on iOS, and Mo
 * Join the IRC channel __#ModPEScripts__ on Freenode
 
 ###Checklist
-[x] Hooks
-[x] Main Namespace
-[x] ModPE
-[ ] Level
-[ ] Player
-[ ] Entity
-[ ] Item
-[ ] Block
-[ ] Server
+- [x] Hooks
+- [x] Main Namespace
+- [x] ModPE
+- [ ] Level
+- [ ] Player
+- [ ] Entity
+- [ ] Item
+- [ ] Block
+- [ ] Server
