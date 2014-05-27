@@ -11,3 +11,14 @@ Currently, ModPE is only available for Minecraft PE version 0.7.2 on iOS, and Mo
 ###Contact and Support
 * Post a message on [BlockLauncher's thread on minecraft forums](http://www.minecraftforum.net/topic/1675581-blocklauncher-an-android-app-that-patches-minecraft-pe-without-reinstall/)
 * Join the IRC channel __#ModPEScripts__ on Freenode
+
+###Checklist
+[x] Hooks
+[x] Main Namespace
+[x] ModPE
+[ ] Level
+[ ] Player
+[ ] Entity
+[ ] Item
+[ ] Block
+[ ] Server
