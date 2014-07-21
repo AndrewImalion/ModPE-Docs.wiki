@@ -8,6 +8,7 @@ selectLevelHook();
 leaveGame();
 attackHook(attacker, victim);
 modTick();
+chatHook(text);
 procCmd(text);
 deathHook(attacker, victim);
 entityRemovedHook(entity);
