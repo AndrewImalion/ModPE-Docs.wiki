@@ -14,6 +14,13 @@ function blockEventHook(x, y, z, type, data) { }
 ```
 * No information available
 
+###chatHook
+```
+function chatHook(text) { }
+```
+* Called when something has been said in chat
+* (String) `text`: The message
+
 ###chatReceiveHook
 ```
 function chatReceiveHook(str, sender) { }
