@@ -9,7 +9,7 @@ leaveGame();
 attackHook(attacker, victim);
 modTick();
 chatHook(text);
-procCmd(text);
+procCmd(cmd);
 deathHook(attacker, victim);
 entityRemovedHook(entity);
 entityAddedHook(entity);
