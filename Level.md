@@ -6,13 +6,13 @@
 ```
 function Level.destroyBlock(x, y, z, shouldDrop);
 ```
-* No information available
+* Destroys a block as if a player destroyed it.
 
 ###dropItem
 ```
 function Level.dropItem(x, y, z, range, id, count, damage);
 ```
-* No information available
+* Drops an item onto the floor.
 
 ###explode
 ```
@@ -24,61 +24,61 @@ function Level.explode(x, y, z, radius);
 ```
 function Level.getAddress();
 ```
-* No information available
+* ???
 
 ###getBrightness
 ```
 function Level.getBrightness(x, y, z);
 ```
-* No information available
+* Returns the brightness in a certain area in the world.
 
 ###getChestSlot
 ```
 function Level.getChestSlot(x, y, z, slot);
 ```
-* No information available
+* Returns the ID of an item in a chest slot.
 
 ###getChestSlotCount
 ```
 function Level.getChestSlotCount(x, y, z, slot);
 ```
-* No information available
+* Returns the count of an item in a chest slot.
 
 ###getChestSlotData
 ```
 function Level.getChestSlotData(x, y, z, slot);
 ```
-* No information available
+* Returns the damage of an item in a chest slot.
 
 ###getData
 ```
 function Level.getData(x, y, z);
 ```
-* No information available
+* Returns the damage of a block in the world.
 
 ###getFurnaceSlot
 ```
 function Level.getFurnaceSlot(x, y, z, slot);
 ```
-* No information available
+* Returns the ID of an item in a furnace.
 
 ###getFurnaceSlotCount
 ```
 function Level.getFurnaceSlotCount(x, y, z, slot);
 ```
-* No information available
+* Returns the count of an item in a furnace.
 
 ###getFurnaceSlotData
 ```
 function Level.getFurnaceSlotData(x, y, z, slot);
 ```
-* No information available
+* Returns the damage of an item in a furnace.
 
 ###getGameMode
 ```
 function Level.getGameMode();
 ```
-* No information available
+* Returns the gamemode for the level, 1 for creative, 0 for survival.
 
 ###getSignText
 ```
