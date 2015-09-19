@@ -13,4 +13,4 @@
   * [Render Types](https://github.com/Connor4898/ModPE-Docs/wiki/Render-Types)
 * [Tutorials](https://github.com/Connor4898/ModPE-Docs/wiki/Tutorials)
 * [Examples](https://github.com/Connor4898/ModPE-Docs/wiki/Examples)
-* **[Old Functions page](https://github.com/Connor4898/ModPE-Docs/wiki/Old-Functions)
+* **[Old Functions page](https://github.com/Connor4898/ModPE-Docs/wiki/Old-Functions-Page)**
