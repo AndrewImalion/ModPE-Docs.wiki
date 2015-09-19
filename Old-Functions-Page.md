@@ -1,4 +1,4 @@
-# NOTICE: This documentation is old. Please visit [this repo](https://github.com/Connor4898/ModPE-Docs/wiki) for the better wiki.
+# NOTICE: This is a mirror of the old functions page.
 
 
 
