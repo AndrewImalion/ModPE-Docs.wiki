@@ -1,7 +1,3 @@
-###### This is a detailed documentation of the Block functions
-
-***
-
 ###defineBlock
 ```
 function Block.defineBlock(blockId, name, textureName, materialSourceId, opaque, renderType);
@@ -13,7 +9,7 @@ Example of a texture matrix:
 ```js
 [["bottom texture name", subID],["top texture name", subID],["south texture name", subID],["north texture name", subID], ["west texture name", subID], ["east texture name", subID]]
 ```
-[Texture names](http://zhuoweizhang.net/mcpetexturenames/)
+[Texture names, along with their `subID`s.](http://zhuoweizhang.net/mcpetexturenames/)
 - `materialSourceId`: **BROKEN** Use a certain's block material as the material for this block.
 - `opaque`: Not transparent?
 - `renderType`: Render type
