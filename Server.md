@@ -36,7 +36,7 @@ function Server.joinServer(serverAddress, port);
 ```
 function Server.sendChat(message);
 ```
-- Sends a message to the server.
+- Sends a message to the server, as if you have typed something in chat.
 
 ***
 
