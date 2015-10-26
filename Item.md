@@ -1,6 +1,29 @@
-###### This is a detailed documentation of the Item functions
-
-***
+###addShapedRecipe
+```
+function Item.addShapedRecipe(id, count, damage, [topSquare, middleSquare, bottomSquare], [letter, itemId, itemDamage,...])
+```
+- Adds a SHAPED crafting recipe.
+- If you need your crafting recipe to be in a specific shape, use this function.
+- `id`: The result of the recipe.
+- `count`: The result of the recipe's count.
+- `damage`: The result of the recipe's damage.
+- `[top, middle, bottom]`: The rows in the crafting grid, uses letters you specified in `key`.
+- `[letter, id, damage, ...]`: The key sequence.
+Example:
+```js
+Item.addShapedRecipe(1, 64, 0, [
+  " x ",
+  "x x",
+  " x "
+], ["x", 2, 0])
+```
+This makes a recipe which gives you 64 stone from 4 pieces of grass shaped in a diamond in the crafting grid.
+If you think this looks stupid, it's actually how crafting is implemented in the game, so if you added recipes using an addon, you would have to do the same thing, but differently. (That isn't explained in the scope of this documentation.)
+Anyways, the three strings that have Xes in them are like a map. They tell where the blocks should be. But what does `"x"` mean? Well, the game looks at the parameter `key`, which is the last one. According to the key, `"x"` means grass, with a damage of zero. Well, what if you wanted more letters than just x?
+You would have to use this pattern:
+```
+["x", 2, 0, "z", 1, 0, /* ID OF SOMETHING, COUNT OF SOMETHING, DAMAGE OF SOMETHING */]
+``` 
 
 ###addCraftRecipe
 ```
@@ -11,6 +34,8 @@ function Item.addCraftRecipe(id, count, damage, ingredients);
 - `count`: how much of that item
 - `damage`: the damage of that item
 - `ingredients`: the recipe itself (`[inputid, inputcount, inputdamage, ...]`)
+
+
 Example:  
 ```js
 Item.addCraftRecipe(256 /* id for shovel */, 1 /* only one */, 0 /* damage is zero */, [1, 1]); //gives iron shovel from stone ;)
@@ -32,7 +57,10 @@ But if you wanted the recipe to consist of one stone, one iron shove, you would 
 ```
 function Item.addFurnaceRecipe(inputId, outputId, outputDamage);
 ```
-* No information available
+- Creates a furnace recipe.
+- `inputId`: What we put in
+- `outputId`: What we get
+- `outputDamage`: What we get's damage.
 
 ###getName
 ```
