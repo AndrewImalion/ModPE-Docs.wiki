@@ -6,7 +6,27 @@
 ```
 function Item.addCraftRecipe(id, count, damage, ingredients);
 ```
-* No information available
+- Adds a crafting recipe.
+- `id`: the resulting item you get from the recipe
+- `count`: how much of that item
+- `damage`: the damage of that item
+- `ingredients`: the recipe itself (`[inputid, inputcount, inputdamage, ...]`)
+Example:  
+```js
+Item.addCraftRecipe(256 /* id for shovel */, 1 /* only one */, 0 /* damage is zero */, [1, 1]); //gives iron shovel from stone ;)
+```
+Ingredients too hard? Here is how it works. You specify this in order, repeating it again for more items.
+```js
+[id, count, damage]
+```
+So if you wanted the recipe to consist of one stone, you would put:
+```js
+[1, 1, 0]
+```
+But if you wanted the recipe to consist of one stone, one iron shove, you would put:
+```js
+[1 /* id (stone) */, 1 /* how much we want */, 0 /* stone has no damage */, 256 /* id of the item (shovel) */, 1 /* how much of id we need */, 0 /* damage */]
+```
 
 ###addFurnaceRecipe
 ```
