@@ -4,39 +4,49 @@
 
 ###defineBlock
 ```
-function Block.defineBlock(blockId, name, textureNames materialSourceId, opaque, renderType);
+function Block.defineBlock(blockId, name, textureName, materialSourceId, opaque, renderType);
 ```
-* No information available
+- `blockId`: The new Block ID
+- `name`: The block's name
+- `textureName`: The name of the texture, or a texture matrix
+Example of a texture matrix: 
+```js
+[["bottom texture name", subID],["top texture name", subID],["south texture name", subID],["north texture name", subID], ["west texture name", subID], ["east texture name", subID]]
+```
+[Texture names](http://zhuoweizhang.net/mcpetexturenames/)
+- `materialSourceId`: **BROKEN** Use a certain's block material as the material for this block.
+- `opaque`: Not transparent?
+- `renderType`: Render type
 
 ###setColor
 ```
 function Block.setColor(blockId, colors);
 ```
-* No information available
+- Set the tint of a block.
 
 ###setDestroyTime
 ```
 function Block.setDestroyTime(blockId, amount);
 ```
-* No information available
+- Sets how long it takes to destroy that block. The lower the faster.
 
 ###setExplosionResistance
 ```
 function Block.setExplosionResistance(blockId, amount);
 ```
-* No information available
+- Sets the explosion resistance.
 
 ###setLightLevel
 ```
 function Block.setLightLevel(blockId, level);
 ```
-* No information available
+- Sets the how much light this block emits.
 
 ###setRenderLayer
 ```
 function Block.setRenderLayer(blockId, renderLayer);
 ```
-* No information available
+- Sets the layer at which this block renders.
 
 ###setShape
 ```
