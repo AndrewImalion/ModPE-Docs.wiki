@@ -6,7 +6,7 @@
 ```
 function Server.getAddress();
 ```
-* No information available
+- Returns the server's address.
 
 ###getAllPlayerNames
 ```
@@ -24,19 +24,19 @@ function Server.getAllPlayers();
 ```
 function Server.getPort();
 ```
-* No information available
+- Returns the server's port. Default: 19132
 
 ###joinServer
 ```
 function Server.joinServer(serverAddress, port);
 ```
-* No information available
+- Joins a server at an address and port.
 
 ###sendChat
 ```
 function Server.sendChat(message);
 ```
-* No information available
+- Sends a message to the server.
 
 ***
 
