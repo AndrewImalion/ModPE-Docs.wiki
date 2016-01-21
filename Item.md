@@ -82,6 +82,34 @@ function Item.setMaxDamage(id, maxDamage);
 
 ***
 
+###setEnchantType
+```
+function Item.setEnchantType(id, type, value)
+```
+* Allows custom items to be enchanted in the enchantment table
+* id: the item ID
+* type: the type of enchantments supported; one of the EnchantType.* constants
+* value: how valuable are the enchantments; usually 1 (a negative or zero value disables enchantment)
+* Note: this only works for custom items and blocks.
+
+List of EnchantTypes:
+
+* EnchantType.weapon
+* EnchantType.bow
+* EnchantType.hoe
+* EnchantType.shears
+* EnchantType.flintAndSteel
+* EnchantType.axe
+* EnchantType.pickaxe
+* EnchantType.shovel
+* EnchantType.fishingRod
+* EnchantType.book
+
+Example:
+```
+Item.setEnchantType(1200, EnchantType.weapon, 1);
+```
+
 ```
 Item.addCraftRecipe(id, count, damage, ingredients);
 Item.addFurnaceRecipe(inputId, outputId, outputDamage);
