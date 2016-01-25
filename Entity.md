@@ -202,6 +202,36 @@ function Entity.spawnMob(x, y, z, typeId, skin);
 
 ***
 
+###setExtraData
+```
+function Entity.setExtraData(entity, key, value)
+```
+* Stores extra data for this entity.
+* key: the name of the data: must be in the form of "yourname.yourmodname.dataname". For example, "zhuowei.swagmod.swaglevel"
+* value: the value of the data: any string.
+
+Example:
+```
+var cow = spawnMob(x, y, z, EntityType.COW);
+Entity.setExtraData(cow, "zhuowei.swagmod.swaglevel", "toomuchswag");
+```
+
+###getExtraData
+```
+function Entity.getExtraData(entity, key)
+```
+* Get extra data for this entity.
+* key: the key you used with setExtraData
+
+Example:
+```
+function attackHook(attacker, victim) {
+  if (Entity.getExtraData(victim, "zhuowei.swagmod.swaglevel") == "toomuchswag")) {
+    clientMessage("this entity has too much swag");
+  }
+}
+```
+
 ```
 Entity.getAll();
 Entity.getAnimalAge(entity);
