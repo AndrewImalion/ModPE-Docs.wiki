@@ -14,4 +14,3 @@
 * [Tutorials](https://github.com/Connor4898/ModPE-Docs/wiki/Tutorials)
 * [Examples](https://github.com/Connor4898/ModPE-Docs/wiki/Examples)
 * **[Old Functions Page](https://github.com/Connor4898/ModPE-Docs/wiki/Old-Functions-Page)**
-* Use this ^ if you like the old format!
