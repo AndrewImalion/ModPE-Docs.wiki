@@ -143,7 +143,7 @@ function Player.enchant(slot, enchantment, level)
 
 Example:
 ```
-if (Player.enchant(Player.getSelectedSlotId(), Enchantment.EFFICIENCY, 1)) {
+if (Player.enchant(Player.getSelectedSlot(), Enchantment.EFFICIENCY, 1)) {
     clientMessage("Added Efficiency:1 enchantment to currently held item");
 } else {
     clientMessage("Failed to add Efficiency:1 enchantment. You can only apply Efficiency to shovels.");
