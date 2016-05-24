@@ -36,7 +36,8 @@ function ModPE.log(str);
 ```
 function ModPE.overrideTexture(url, textureName);
 ```
-* No information available
+* (String) `textureName`: The name of the texture to override.
+* (String) `url`: The URL of an image.
 
 ###readData
 ```
@@ -122,13 +123,13 @@ function ModPE.setItem(id, iconName, iconSubindex, name, maxStack);
 ```
 function ModPE.setItems(url);
 ```
-* No information available
+* (String) `url`: Changes the texture of items using the image at the specified URL.
 
 ###setTerrain
 ```
 function ModPE.setTerrain(url);
 ```
-* No information available
+* (String) `url`: Changes the texture of all terrain blocks with the image at the specified URL.
 
 ###showTipMessage
 ```
