@@ -10,6 +10,7 @@
     * [Item](https://github.com/Connor4898/ModPE-Docs/wiki/Item)
     * [Block](https://github.com/Connor4898/ModPE-Docs/wiki/Block)
     * [Server](https://github.com/Connor4898/ModPE-Docs/wiki/Server)
+  * [MobsID](https://github.com/AndrewImalion/ModPE-Docs/wiki/MobsID)
   * [Render Types](https://github.com/Connor4898/ModPE-Docs/wiki/Render-Types)
 * [Tutorials](https://github.com/Connor4898/ModPE-Docs/wiki/Tutorials)
 * [Examples](https://github.com/Connor4898/ModPE-Docs/wiki/Examples)
