@@ -9,7 +9,8 @@ for example，
  `Entity.spawnMob(x, y, z, typeId, skin)`, as the _argu_ `typeID`
 
 `Entity.getEntityTypeId(entity)` as _return_
-
+# More
+[PocketEditionData](http://minecraft.gamepedia.com/Pocket_Edition_data_values)
 
 ***
 ## Passive
