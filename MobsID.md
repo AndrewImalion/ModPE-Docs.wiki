@@ -12,6 +12,7 @@ for example，
 # More
 [PocketEditionData](http://minecraft.gamepedia.com/Pocket_Edition_data_values)
 
+[携带版数据值](http://minecraft-zh.gamepedia.com/数据值（携带版）)
 ***
 ## Passive
 * ![](https://hydra-media.cursecdn.com/minecraft-zh.gamepedia.com/5/53/ChickenFace.png?version=7f8827d6af275bcea0711dfcba1106df)Chicken 鸡  `10`
